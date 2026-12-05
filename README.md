@@ -375,6 +375,7 @@ A curated list of Microservice Architecture related principles and technologies.
 
 ### Monitoring & Debugging
 
+- [AI Cloud Status Monitor MCP](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp) - Open-source Model Context Protocol server aggregating live operational status, component health, and incident feeds across AI and cloud providers without API keys.
 - [Beats](https://www.elastic.co/beats/) - Lightweight shippers for Elasticsearch & Logstash.
 - [Elastalert](https://github.com/yelp/elastalert) - Easy & flexible alerting for Elasticsearch.
 - [Ganglia](http://ganglia.info/) - A scalable distributed monitoring system for high-performance computing systems such as clusters and grids.
