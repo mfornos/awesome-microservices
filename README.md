@@ -209,6 +209,7 @@ A curated list of Microservice Architecture related principles and technologies.
 - [Koa](http://koajs.com/) - Next generation web framework for Node.js
 - [Loopback](http://loopback.io/) - Node.js framework for creating APIs and easily connecting to backend data sources.
 - [NestJS](https://docs.nestjs.com/) - A Node.js framework for building efficient and scalable server-side applications with a built-in microservices support.
+- [Open Agentic CostGuard](https://github.com/xgbtxy/open-agentic-costguard) - Zero-dependency Node.js 20 microservice and Streamable HTTP MCP server for 12-model LLM cost routing, 10-rule prompt safety redlines, and `/health` monitoring.
 - [Seneca](https://github.com/senecajs/seneca) - A microservices toolkit for Node.js
 - [Serverless](https://github.com/serverless/serverless) - Build and maintain web, mobile and IoT applications running on AWS Lambda and API Gateway (formerly known as JAWS).
 - [tRPC](https://github.com/trpc/trpc) - End-to-end typesafe APIs.
