@@ -286,6 +286,7 @@ A curated list of Microservice Architecture related principles and technologies.
 - [Kuma](https://kuma.io/) - Platform agnostic open source control plane for service mesh and microservices.
 - [Linkerd](https://linkerd.io/) - Resilient service mesh for cloud native apps.
 - [Neutrino](https://github.com/eBay/Neutrino) - Extensible software load balancer.
+- [Oleg x402 Tools](https://x402.fored.id) - Deterministic x402 payment-gated security/dev utility APIs and MCP tools.
 - [OpenResty](http://openresty.org/) - Fast web application server built on top of Nginx.
 - [Open Service Mesh](https://openservicemesh.io/) - Lightweight and extensible cloud native service mesh.
 - [Otoroshi](https://www.otoroshi.io/) - Modern HTTP reverse proxy with lightweight API management.
