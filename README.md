@@ -182,7 +182,6 @@ A curated list of Microservice Architecture related principles and technologies.
 ### API Gateways / Edge Services
 
 * [APISIX](https://apisix.apache.org/) - Dynamic, real-time, high-performance open-source cloud-native API gateway.
-* [Emissary-ingress](https://www.getambassador.io/products/api-gateway) - Kubernetes-native API gateway built on Envoy Proxy.
 * [Envoy](https://www.envoyproxy.io/) - Cloud-native high-performance edge and service proxy.
 * [Kong](https://konghq.com/) - Open-source, cloud-native API gateway.
 * [KrakenD](https://www.krakend.io/) - Stateless, high-performance API gateway.
@@ -194,7 +193,6 @@ A curated list of Microservice Architecture related principles and technologies.
 * [CoreDNS](https://coredns.io/) - Flexible, plugin-driven DNS server for service discovery.
 * [etcd](https://etcd.io/) - Distributed, reliable key-value store.
 * [Nacos](https://nacos.io/) - Dynamic service discovery, configuration, and service management platform.
-* [Spring Cloud Config](https://spring.io/projects/spring-cloud-config) - Server and client-side support for externalized configuration in a distributed system.
 * [ZooKeeper](https://zookeeper.apache.org/) - Centralized service for configuration, naming, and distributed synchronization.
 
 ### Workflow Orchestration
@@ -273,7 +271,6 @@ A curated list of Microservice Architecture related principles and technologies.
 
 * [Apache Avro](https://avro.apache.org/) - Data serialization system with schema evolution support.
 * [CBOR](https://cbor.io/) - Concise Binary Object Representation.
-* [Jackson](https://github.com/FasterXML/jackson) - High-performance JSON and data-processing suite for the JVM.
 * [MessagePack](https://msgpack.org/) - Efficient binary serialization format.
 * [Protocol Buffers](https://protobuf.dev/) - Language-neutral, platform-neutral mechanism for serializing structured data.
 
