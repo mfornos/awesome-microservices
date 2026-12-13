@@ -66,7 +66,7 @@ A curated list of Microservice Architecture related principles and technologies.
 * [Dapr](https://dapr.io/) - Open source runtime for writing highly performant microservices using any programming language.
 * [Deno](https://deno.com/) - JavaScript, TypeScript, and WebAssembly runtime with secure defaults and a great developer experience.
 * [Eclipse MicroProfile](https://microprofile.io/) - Open forum to optimize Enterprise Java for a microservices architecture.
-* [Erlang/OTP](https://www.erlang.org/) - Programming language used to build massively scalable soft real-time systems with requirements on high availability.
+* [Erlang/OTP](https://github.com/erlang/otp) - Programming language used to build massively scalable soft real-time systems with requirements on high availability.
 * [Gleam](https://gleam.run/) - Friendly, type-safe functional language for building scalable systems.
 * [GraalVM](https://www.graalvm.org/) - High-performance runtime that provides significant improvements in application performance and efficiency.
 * [Helidon](https://helidon.io/) - Collection of Java libraries for writing microservices that run on a fast web core powered by Netty.
