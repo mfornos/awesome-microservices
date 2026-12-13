@@ -173,6 +173,7 @@ A curated list of Microservice Architecture related principles and technologies.
 
 ## Frontend / UI
 
+* [htmx](https://htmx.org) - Library for composing hypermedia UIs from HTML fragments served by independent backend microservices.
 * [Module Federation](https://module-federation.io/) - Architectural pattern and runtime for sharing code and micro-frontends.
 * [Single-SPA](https://single-spa.js.org/) - JavaScript router for front-end microservices.
 
