@@ -341,7 +341,6 @@ A curated list of Microservice Architecture related principles and technologies.
 * [The Twelve-Factor App](https://12factor.net/) - Methodology for building portable, cloud-ready services.
 * [CQRS](https://martinfowler.com/bliki/CQRS.html) & [Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html) - Separating read/write models and persisting state changes as events.
 * [CAP Theorem](https://en.wikipedia.org/wiki/CAP_theorem) - Trade-offs among consistency, availability, and partition tolerance.
-* [Eventual Consistency](https://martinfowler.com/eaaDev/EventualConsistency.html) - Consistency model for distributed data stores and asynchronous workflows.
 
 ## Articles & Papers
 
