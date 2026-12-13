@@ -247,9 +247,10 @@ A curated list of Microservice Architecture related principles and technologies.
 * [Prometheus](https://prometheus.io/) - Systems monitoring and alerting toolkit.
 
 ### Reactivity
-
+* [Feldera](https://feldera.com) - Incremental view maintenance (IVM) engine built on DBSP that continuously computes SQL queries over changing data streams without full recomputation.
 * [Project Reactor](https://projectreactor.io/) - Non-blocking reactive foundation for the JVM.
 * [ReactiveX](https://reactivex.io/) - Cross-language API for asynchronous programming with observable streams.
+* [RisingWave](https://risingwave.com) - Open-source, PostgreSQL-compatible distributed SQL streaming database for processing real-time event streams and maintaining incremental views.
 
 ### Resilience
 
@@ -282,7 +283,7 @@ A curated list of Microservice Architecture related principles and technologies.
 * [CockroachDB](https://www.cockroachlabs.com/) - Cloud-native, distributed SQL database.
 * [Couchbase](https://www.couchbase.com/) - Distributed NoSQL cloud database.
 * [CrateDB](https://cratedb.com/) - Distributed SQL database for real-time analytics.
-* [Elasticsearch](https://www.elastic.co/elasticsearch) - Distributed search and analytics engine.
+* [DuckDB](https://duckdb.org) - High-performance, in-process analytical SQL database system designed for fast local and embedded OLAP workloads.
 * [Infinispan](https://infinispan.org/) - Concurrent distributed key/value datastore used for caching.
 * [InfluxDB](https://www.influxdata.com/) - Scalable datastore for metrics, events, and real-time analytics.
 * [TiDB](https://www.pingcap.com/tidb/) - Distributed, MySQL-compatible HTAP database.
