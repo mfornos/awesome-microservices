@@ -210,7 +210,6 @@ A curated list of Microservice Architecture related principles and technologies.
 * [Ignite](https://ignite.apache.org/) - High-performance, integrated and distributed in-memory platform for computing and transacting on large-scale data sets in real-time.
 * [Libp2p](https://libp2p.io/) - Framework and suite of protocols for building peer-to-peer network applications.
 * [Valkey](https://valkey.io/) - High-performance open-source in-memory key-value datastore.
-* [Zenoh](https://zenoh.io/) - Pub/sub/query protocol unifying data in motion, data at rest, and computations.
 
 ### Job Schedulers / Workload Automation
 
