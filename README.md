@@ -61,26 +61,26 @@ A curated list of Microservice Architecture related principles and technologies.
 ## Frameworks / Runtimes
 
 * [Akka](https://akka.io/) - Toolkit and runtime for building highly concurrent, distributed, and resilient message-driven applications on the JVM.
-* [Axon](https://www.axoniq.io/) `(c)` - An end-to-end development and infrastructure platform for easy development and running of any DDD, CQRS and Event Sourcing applications on JVM.
+* [Axon](https://www.axoniq.io/) `(c)` - End-to-end development and infrastructure platform for building and running DDD, CQRS and Event Sourcing applications on JVM.
 * [Bun](https://bun.sh/) - Fast all-in-one JavaScript runtime.
 * [Dapr](https://dapr.io/) - Open source runtime for writing highly performant microservices using any programming language.
 * [Deno](https://deno.com/) - JavaScript, TypeScript, and WebAssembly runtime with secure defaults and a great developer experience.
-* [Eclipse MicroProfile](https://microprofile.io/) - An open forum to optimize Enterprise Java for a microservices architecture.
+* [Eclipse MicroProfile](https://microprofile.io/) - Open forum to optimize Enterprise Java for a microservices architecture.
 * [Erlang/OTP](https://www.erlang.org/) - Programming language used to build massively scalable soft real-time systems with requirements on high availability.
-* [Gleam](https://gleam.run/) - A friendly language for building type-safe, scalable systems.
+* [Gleam](https://gleam.run/) - Friendly, type-safe functional language for building scalable systems.
 * [GraalVM](https://www.graalvm.org/) - High-performance runtime that provides significant improvements in application performance and efficiency.
 * [Helidon](https://helidon.io/) - Collection of Java libraries for writing microservices that run on a fast web core powered by Netty.
-* [Micronaut](https://micronaut.io/) - A modern, JVM-based, full-stack framework for building modular, easily testable microservice applications.
-* [Open Liberty](https://openliberty.io/) - A lightweight open framework for building fast and efficient cloud-native Java microservices.
+* [Micronaut](https://micronaut.io/) - Modern, JVM-based, full-stack framework for building modular, easily testable microservice applications.
+* [Open Liberty](https://openliberty.io/) - Lightweight open framework for building fast and efficient cloud-native Java microservices.
 * [SmallRye](https://smallrye.io/) - APIs and implementations tailored for cloud development, including Eclipse MicroProfile.
-* [Spin](https://developer.fermyon.com/spin) - An open source framework for building and running fast, secure, and composable cloud microservices with WebAssembly.
+* [Spin](https://developer.fermyon.com/spin) - Open source framework for building and running fast, secure, and composable cloud microservices with WebAssembly.
 * [Vert.X](https://vertx.io/) - Toolkit for building reactive applications on the JVM.
 
 ## Service Toolkits
 
 ### Polyglot
 
-* [GRPC](https://grpc.io/) - A high performance, open source, general RPC framework that puts mobile and HTTP/2 first.
+* [GRPC](https://grpc.io/) - High performance, open source, general RPC framework that puts mobile and HTTP/2 first.
 
 ### C
 
@@ -88,20 +88,20 @@ A curated list of Microservice Architecture related principles and technologies.
 
 ### C++
 
-* [Cap'n Proto RPC](https://capnproto.org/rpc.html) - The Cap'n Proto C++ RPC implementation.
+* [Cap'n Proto RPC](https://capnproto.org/rpc.html) - Cap'n Proto C++ RPC implementation.
 * [Poco](https://pocoproject.org/) - C++ class libraries for building network-based applications and servers.
-* [uWebSockets](https://github.com/uNetworking/uWebSockets) - Simple, secure & standards compliant web server for the most demanding of applications.
+* [uWebSockets](https://github.com/uNetworking/uWebSockets) - Simple, secure & standards compliant web server for demanding applications.
 
 ### C#
 
-* [Awesome Microservices .NET Core](https://github.com/thangchung/awesome-dotnet-core) - A collection of resources and tools for microservices in .NET.
+* [Awesome Microservices .NET Core](https://github.com/thangchung/awesome-dotnet-core) - Curated resources and tools for microservices in .NET.
 
 ### Erlang VM
 
 #### Elixir
 
 * [Phoenix](https://www.phoenixframework.org/) - Framework for building HTML5 apps, API backends and distributed systems.
-* [Plug](https://github.com/elixir-plug/plug) - A specification and conveniences for composable modules between web applications.
+* [Plug](https://github.com/elixir-plug/plug) - Specification and conveniences for composable modules between web applications.
 
 #### Erlang
 
@@ -114,32 +114,32 @@ A curated list of Microservice Architecture related principles and technologies.
 * [Fiber](https://gofiber.io/) - Express inspired web framework built on top of Fasthttp.
 * [Gin](https://gin-gonic.com/) - HTTP web framework written in Go.
 * [Goa](https://goa.design/) - Design-based HTTP microservices in Go.
-* [Go-zero](https://go-zero.dev/) - A web and rpc distributed system development framework.
+* [Go-zero](https://go-zero.dev/) - Web and rpc distributed system development framework.
 
 ### Haskell
 
 * [Servant](https://www.servant.dev/) - Type-level web DSL.
-* [Yesod](https://www.yesodweb.com/) - The Haskell RESTful web framework.
+* [Yesod](https://www.yesodweb.com/) - Haskell RESTful web framework.
 
 ### Java VM
 
 #### Java
 
-* [Armeria](https://armeria.dev/) - Open-source asynchronous HTTP/2 RPC/REST client/server library built on Netty, Thrift and gRPC.
+* [Armeria](https://armeria.dev/) - Open-source asynchronous HTTP/2 RPC/REST client and server library built on Netty, Thrift and gRPC.
 * [Disruptor](https://lmax-exchange.github.io/disruptor/) - High-performance inter-thread messaging library.
 * [Dropwizard](https://www.dropwizard.io/) - Java framework for developing ops-friendly, high-performance, RESTful web services.
-* [Dubbo](https://dubbo.apache.org/) - High-performance, Java based RPC framework open-sourced by Alibaba.
-* [Quarkus](https://quarkus.io/) - A Kubernetes Native Java stack tailored for OpenJDK HotSpot and GraalVM.
-* [Spring Boot](https://spring.io/projects/spring-boot) - Makes it easy to create stand-alone, production-grade Spring based applications.
+* [Dubbo](https://dubbo.apache.org/) - High-performance, Java based RPC framework.
+* [Quarkus](https://quarkus.io/) - Kubernetes Native Java stack tailored for OpenJDK HotSpot and GraalVM.
+* [Spring Boot](https://spring.io/projects/spring-boot) - Framework for creating stand-alone, production-grade Spring based applications.
 
 #### Kotlin
 
-* [Http4k](https://www.http4k.org/) - Lightweight but fully-featured HTTP toolkit written in pure Kotlin.
+* [Http4k](https://www.http4k.org/) - Lightweight, functional HTTP toolkit written in pure Kotlin.
 * [Ktor](https://ktor.io/) - Framework for building asynchronous servers and clients in connected systems using Kotlin.
 
 #### Scala
 
-* [Http4s](https://http4s.org/) - A minimal, idiomatic Scala interface for HTTP.
+* [Http4s](https://http4s.org/) - Minimal, idiomatic Scala interface for HTTP.
 * [Play](https://www.playframework.com/) - High velocity web framework for Java and Scala.
 
 ### Node.js
@@ -147,7 +147,7 @@ A curated list of Microservice Architecture related principles and technologies.
 * [Express](https://expressjs.com/) - Fast, unopinionated, minimalist web framework for Node.js.
 * [Fastify](https://fastify.dev/) - Fast and low overhead web framework for Node.js.
 * [Hono](https://hono.dev/) - Small, simple, and ultrafast web framework for the edge and multiple runtimes.
-* [NestJS](https://nestjs.com/) - A Node.js framework for building efficient and scalable server-side applications with built-in microservices support.
+* [NestJS](https://nestjs.com/) - Progressive TypeScript framework for building efficient and scalable server-side applications with built-in microservices support.
 * [tRPC](https://trpc.io/) - End-to-end typesafe APIs.
 
 ### PHP
@@ -193,21 +193,28 @@ A curated list of Microservice Architecture related principles and technologies.
 * [CoreDNS](https://coredns.io/) - Flexible, plugin-driven DNS server for service discovery.
 * [etcd](https://etcd.io/) - Distributed, reliable key-value store.
 * [Nacos](https://nacos.io/) - Dynamic service discovery, configuration, and service management platform.
+* [Spring Cloud Config](https://spring.io/projects/spring-cloud-config) - Server and client-side support for externalized configuration in a distributed system.
 * [ZooKeeper](https://zookeeper.apache.org/) - Centralized service for configuration, naming, and distributed synchronization.
 
 ### Workflow Orchestration
 
 * [Camunda](https://camunda.com/) - Process orchestration platform supporting BPMN and DMN workflows.
+* [Inngest](https://www.inngest.com/) - Event-driven durable execution engine for background jobs and workflows.
+* [Kestra](https://kestra.io/) - Open source event-driven, language-agnostic orchestration and scheduling platform.
 * [Temporal](https://temporal.io/) - Durable execution platform for orchestrating fault-tolerant microservices.
 
 ### Elasticity
 
-* [KEDA](https://keda.sh/) - Kubernetes-based Event Driven Autoscaling.
-* [Kubernetes](https://kubernetes.io/) - Container orchestration for automated deployment, scaling, and management.
+* [Hazelcast](https://hazelcast.com/) - Open source in-memory data-grid for distributing data and computation across servers, clusters, and geographies.
+* [Ignite](https://ignite.apache.org/) - High-performance, integrated and distributed in-memory platform for computing and transacting on large-scale data sets in real-time.
+* [Libp2p](https://libp2p.io/) - Framework and suite of protocols for building peer-to-peer network applications.
+* [Valkey](https://valkey.io/) - High-performance open-source in-memory key-value datastore.
+* [Zenoh](https://zenoh.io/) - Pub/sub/query protocol unifying data in motion, data at rest, and computations.
 
 ### Job Schedulers / Workload Automation
 
 * [Apache Airflow](https://airflow.apache.org/) - Platform to programmatically author, schedule, and monitor workflows.
+* [Celery](https://docs.celeryq.dev/) - Asynchronous task queue based on distributed message passing with scheduling support.
 * [Nomad](https://www.nomadproject.io/) - Workload orchestrator to deploy and manage containers and non-containerized applications.
 
 ### Local Development
@@ -230,6 +237,7 @@ A curated list of Microservice Architecture related principles and technologies.
 * [Apache Pulsar](https://pulsar.apache.org/) - Cloud-native, distributed messaging and streaming platform.
 * [NATS](https://nats.io/) - High-performance, cloud-native messaging system.
 * [RabbitMQ](https://www.rabbitmq.com/) - Open-source message broker.
+* [Zenoh](https://zenoh.io/) - Pub/sub/query protocol unifying data in motion, data at rest, and computations.
 
 ### Monitoring & Debugging
 
@@ -246,15 +254,17 @@ A curated list of Microservice Architecture related principles and technologies.
 ### Resilience
 
 * [Chaos Mesh](https://chaos-mesh.org/) - Cloud-native chaos engineering platform for Kubernetes.
-* [Resilience4j](https://resilience4j.readme.io/) - Fault-tolerance library for Java providing circuit breakers, rate limiters, retries, and bulkheads.
 * [LitmusChaos](https://litmuschaos.io/) - Cloud-native chaos engineering framework for Kubernetes.
+* [Resilience4j](https://resilience4j.readme.io/) - Fault-tolerance library for Java providing circuit breakers, rate limiters, retries, and bulkheads.
 * [Toxiproxy](https://github.com/Shopify/toxiproxy) - TCP proxy to simulate network and system conditions.
 
 ### Security
 
-* [Cert-Manager](https://cert-manager.io/) - Cloud-native X.509 certificate management for Kubernetes.
+* [Cerbos](https://cerbos.dev/) - Authorization management system for authoring, testing, and deploying access policies.
+* [Dex](https://dexidp.io/) - OpenID Connect provider and third-party OAuth 2.0 delegation service.
 * [Keycloak](https://www.keycloak.org/) - Open-source identity and access management.
 * [Open Policy Agent (OPA)](https://www.openpolicyagent.org/) - General-purpose policy engine.
+* [ORY](https://www.ory.sh/) - Open source identity infrastructure and services.
 * [SPIFFE / SPIRE](https://spiffe.io/) - Cloud-native workload identity framework.
 * [Vault](https://www.vaultproject.io/) - Secrets management and encryption as a service.
 
@@ -272,6 +282,9 @@ A curated list of Microservice Architecture related principles and technologies.
 * [CockroachDB](https://www.cockroachlabs.com/) - Cloud-native, distributed SQL database.
 * [Couchbase](https://www.couchbase.com/) - Distributed NoSQL cloud database.
 * [CrateDB](https://cratedb.com/) - Distributed SQL database for real-time analytics.
+* [Elasticsearch](https://www.elastic.co/elasticsearch) - Distributed search and analytics engine.
+* [Infinispan](https://infinispan.org/) - Concurrent distributed key/value datastore used for caching.
+* [InfluxDB](https://www.influxdata.com/) - Scalable datastore for metrics, events, and real-time analytics.
 * [TiDB](https://www.pingcap.com/tidb/) - Distributed, MySQL-compatible HTAP database.
 
 ### Testing
