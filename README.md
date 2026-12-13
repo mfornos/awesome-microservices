@@ -417,6 +417,7 @@ A curated list of Microservice Architecture related principles and technologies.
 - [ORY](https://www.ory.sh/) - Open source identity infrastructure and services.
 - [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard) — Runtime defense layer for AI agent memory poisoning (OWASP ASI06). Detects tampered memory entries, prompt injection in memory paths, and secret leakage. YAML policies, microsecond latency, zero external dependencies.
 - [SCIM](https://simplecloud.info/) - System for Cross-domain Identity Management.
+- [SPIFFE](https://spiffe.io/) - Universal identity control plane for distributed systems.
 - [Vault](https://www.vaultproject.io/) - Secures, stores, and tightly controls access to tokens, passwords, certificates, API keys, and other secrets in modern computing.
 
 ### Serialization
