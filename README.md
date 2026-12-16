@@ -198,6 +198,7 @@ A curated list of Microservice Architecture related principles and technologies.
 ### Workflow Orchestration
 
 * [Camunda](https://camunda.com/) - Process orchestration platform supporting BPMN and DMN workflows.
+* [Flux](https://github.com/flux-systems-dev/flux) - Single-binary Rust durable execution engine implementing the Temporal gRPC protocol with built-in WAL storage.
 * [Inngest](https://www.inngest.com/) - Event-driven durable execution engine for background jobs and workflows.
 * [Kestra](https://kestra.io/) - Open source event-driven, language-agnostic orchestration and scheduling platform.
 * [Temporal](https://temporal.io/) - Durable execution platform for orchestrating fault-tolerant microservices.
