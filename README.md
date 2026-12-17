@@ -181,6 +181,7 @@ A curated list of Microservice Architecture related principles and technologies.
 
 ### API Gateways / Edge Services
 
+* [AI Panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted MIT-licensed Go (Kratos) and React AI API gateway and token relay with OpenAI/Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 * [APISIX](https://apisix.apache.org/) - Dynamic, real-time, high-performance open-source cloud-native API gateway.
 * [Envoy](https://www.envoyproxy.io/) - Cloud-native high-performance edge and service proxy.
 * [Kong](https://konghq.com/) - Open-source, cloud-native API gateway.
