@@ -234,6 +234,7 @@ A curated list of Microservice Architecture related principles and technologies.
 * [Apache Kafka](https://kafka.apache.org/) - Distributed event streaming platform.
 * [Apache Pulsar](https://pulsar.apache.org/) - Cloud-native, distributed messaging and streaming platform.
 * [NATS](https://nats.io/) - High-performance, cloud-native messaging system.
+* [Outpost](https://hookdeck.com/outpost) - Open-source outbound webhook and event delivery infrastructure.
 * [RabbitMQ](https://www.rabbitmq.com/) - Open-source message broker.
 * [Zenoh](https://zenoh.io/) - Pub/sub/query protocol unifying data in motion, data at rest, and computations.
 
