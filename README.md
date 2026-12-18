@@ -198,6 +198,7 @@ A curated list of Microservice Architecture related principles and technologies.
 ### Workflow Orchestration
 
 * [Camunda](https://camunda.com/) - Process orchestration platform supporting BPMN and DMN workflows.
+*  [DBOS](https://github.com/dbos-inc/dbos-transact-py) - Durable workflow library that checkpoints state in Postgres.
 * [Inngest](https://www.inngest.com/) - Event-driven durable execution engine for background jobs and workflows.
 * [Kestra](https://kestra.io/) - Open source event-driven, language-agnostic orchestration and scheduling platform.
 * [Temporal](https://temporal.io/) - Durable execution platform for orchestrating fault-tolerant microservices.
