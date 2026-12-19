@@ -185,6 +185,7 @@ A curated list of Microservice Architecture related principles and technologies.
 * [Envoy](https://www.envoyproxy.io/) - Cloud-native high-performance edge and service proxy.
 * [Kong](https://konghq.com/) - Open-source, cloud-native API gateway.
 * [KrakenD](https://www.krakend.io/) - Stateless, high-performance API gateway.
+* [Kyorux API Gateway](https://github.com/kyoruxhq/kyorux-gateway) - Maintained fork of Kong Gateway OSS 3.9.4 with Kong 3.x configuration compatibility and built-in OpenID Connect.
 * [Traefik](https://traefik.io/traefik/) - Cloud-native HTTP reverse proxy and load balancer.
 
 ### Configuration & Discovery
