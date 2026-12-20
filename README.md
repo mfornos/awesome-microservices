@@ -193,6 +193,7 @@ A curated list of Microservice Architecture related principles and technologies.
 * [CoreDNS](https://coredns.io/) - Flexible, plugin-driven DNS server for service discovery.
 * [etcd](https://etcd.io/) - Distributed, reliable key-value store.
 * [Nacos](https://nacos.io/) - Dynamic service discovery, configuration, and service management platform.
+* [nacos-kong-sync](https://github.com/wssaidong/nacos-kong-sync) - Standalone reconciler syncing Nacos service instances into Kong upstreams and targets.
 * [ZooKeeper](https://zookeeper.apache.org/) - Centralized service for configuration, naming, and distributed synchronization.
 
 ### Workflow Orchestration
