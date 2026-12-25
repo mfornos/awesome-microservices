@@ -262,6 +262,7 @@ A curated list of Microservice Architecture related principles and technologies.
 * [Cerbos](https://cerbos.dev/) - Authorization management system for authoring, testing, and deploying access policies.
 * [Dex](https://dexidp.io/) - OpenID Connect provider and third-party OAuth 2.0 delegation service.
 * [Keycloak](https://www.keycloak.org/) - Open-source identity and access management.
+* [NyxSynth MCP](https://github.com/NyxSynth/nyxsynth-mcp) - Zero-dependency Python 3.12 Model Context Protocol server and CLI (v0.3.0) with 7 tools, persistent SQLite WAL spend limits, and HTTP 402 authorization.
 * [Open Policy Agent (OPA)](https://www.openpolicyagent.org/) - General-purpose policy engine.
 * [ORY](https://www.ory.sh/) - Open source identity infrastructure and services.
 * [SPIFFE / SPIRE](https://spiffe.io/) - Cloud-native workload identity framework.
