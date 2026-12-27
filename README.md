@@ -288,6 +288,7 @@ A curated list of Microservice Architecture related principles and technologies.
 ### Testing
 
 * [k6](https://k6.io/) - Open-source load testing tool.
+* [MiniPerf](https://github.com/MaxoPerf/miniperf) - Deterministic AI tests for APIs, browsers and load, written in plain English and YAML.
 * [Pact](https://pact.io/) - Consumer-driven contract testing framework.
 * [WireMock](https://wiremock.org/) - API mocking and service virtualization tool.
 
