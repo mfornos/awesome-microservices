@@ -294,6 +294,7 @@ A curated list of Microservice Architecture related principles and technologies.
 ## Continuous Integration & Delivery
 
 * [Argo CD](https://argo-cd.readthedocs.io/) - Declarative, GitOps continuous delivery tool for Kubernetes.
+* [Depot CI](https://depot.dev/docs/ci/overview) - Hosted CI system that runs GitHub Actions workflows on its own Linux and macOS machines.
 * [Flux](https://fluxcd.io/) - Open and extensible continuous delivery solution for Kubernetes.
 * [Tekton](https://tekton.dev/) - Cloud-native framework for creating CI/CD pipelines.
 
