@@ -253,6 +253,7 @@ A curated list of Microservice Architecture related principles and technologies.
 ### Resilience
 
 * [Chaos Mesh](https://chaos-mesh.org/) - Cloud-native chaos engineering platform for Kubernetes.
+* [Global B2B Compliance MCP](https://github.com/ldc861117/global-b2b-compliance-mcp) - Open-source resilience and compliance toolkit featuring Kafka/SQS DLQ replay workers, Terraform IaC modules, zero-key canary migration guards, and FinOps TCO budget gates for microservices.
 * [LitmusChaos](https://litmuschaos.io/) - Cloud-native chaos engineering framework for Kubernetes.
 * [Resilience4j](https://resilience4j.readme.io/) - Fault-tolerance library for Java providing circuit breakers, rate limiters, retries, and bulkheads.
 * [Toxiproxy](https://github.com/Shopify/toxiproxy) - TCP proxy to simulate network and system conditions.
