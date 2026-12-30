@@ -264,6 +264,7 @@ A curated list of Microservice Architecture related principles and technologies.
 * [Keycloak](https://www.keycloak.org/) - Open-source identity and access management.
 * [Open Policy Agent (OPA)](https://www.openpolicyagent.org/) - General-purpose policy engine.
 * [ORY](https://www.ory.sh/) - Open source identity infrastructure and services.
+* [RowFence](https://github.com/NGrey9/rowfence) - Local-first PostgreSQL and Supabase Row-Level Security (RLS) policy auditor, multi-tenant access matrix simulator, and pgTAP test generator.
 * [SPIFFE / SPIRE](https://spiffe.io/) - Cloud-native workload identity framework.
 * [Vault](https://www.vaultproject.io/) - Secrets management and encryption as a service.
 
