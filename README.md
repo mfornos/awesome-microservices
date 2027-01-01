@@ -287,6 +287,7 @@ A curated list of Microservice Architecture related principles and technologies.
 
 ### Testing
 
+* [Antifailure](https://github.com/antifailure/antifailure) - Runs each pull request on a temporary copy of all services, with masked Postgres data and mocked outside APIs.
 * [k6](https://k6.io/) - Open-source load testing tool.
 * [Pact](https://pact.io/) - Consumer-driven contract testing framework.
 * [WireMock](https://wiremock.org/) - API mocking and service virtualization tool.
