@@ -296,6 +296,7 @@ A curated list of Microservice Architecture related principles and technologies.
 * [Argo CD](https://argo-cd.readthedocs.io/) - Declarative, GitOps continuous delivery tool for Kubernetes.
 * [Flux](https://fluxcd.io/) - Open and extensible continuous delivery solution for Kubernetes.
 * [Tekton](https://tekton.dev/) - Cloud-native framework for creating CI/CD pipelines.
+* [ZeroCI](https://github.com/Liebreich-Software/zeroci) - Offline GitHub Actions, Dockerfile, and Docker Compose security auditor with SARIF 2.1.0 export and CI gating.
 
 ## Web API Modeling & Documentation
 
